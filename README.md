@@ -1,23 +1,166 @@
-# KaosHub
+<p align="center">
+  <img src="screenshots/banner.jpg" alt="KaosHub: everything you watch, play and listen to. One home." width="100%">
+</p>
 
-Your films, shows, music and games in one place, on your PC, phone, tablet and TV.
+<h1 align="center">KaosHub</h1>
 
-## Download
+<p align="center">
+  <b>Everything you watch, play and listen to. One home.</b><br>
+  Films, shows, live TV, football, YouTube, music, games and karaoke, with Jarvis, your own voice assistant.<br>
+  On your Windows PC, Android phone, tablet and TV. <b>Coming soon to Xbox.</b>
+</p>
+
+<p align="center">
+  <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/Kaosash/KaosHub-Download?label=Download&style=for-the-badge&color=3b82f6" alt="Download the latest version"></a>
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0ea5e9?style=for-the-badge" alt="Windows 10 and 11">
+  <img src="https://img.shields.io/badge/Android-phone%20%7C%20tablet%20%7C%20TV-22c55e?style=for-the-badge" alt="Android phone, tablet and TV">
+</p>
+
+---
+
+## ⬇️ Download
 
 Get the newest version from **[Releases](../../releases/latest)**:
 
-- **Windows PC:** `KaosHub-Install-<version>.exe`. Open it and follow the steps.
-- **Android phone, tablet or TV:** `KaosHub-<version>.apk`. Open it on the device (Android asks you to allow installing it once).
+| Device | File | How |
+| --- | --- | --- |
+| 🖥️ **Windows PC** | `KaosHub-Install-<version>.exe` | Open it and press **Install**. Jarvis shows you around while it installs. |
+| 📱 **Android phone, tablet or TV** | `KaosHub-<version>.apk` | Open it on the device. Android asks you once to allow installing it. |
 
-Already have KaosHub? It updates itself from here. Every update is signed, and KaosHub only installs updates that carry the KaosHub signature.
+**Already have KaosHub?** You don't need to do anything. It updates itself from here: the new version downloads quietly and goes in when nobody's using KaosHub. Every update is signed, and KaosHub refuses anything without the KaosHub signature.
 
-KaosHub needs one cloud service (Real-Debrid, TorBox, Premiumize or AllDebrid) or films on your PC, plus a free TMDB key. The setup guide in the app shows you where to get each one.
+### What you need
 
-## About this page
+- **One cloud service** for your films and shows: Real-Debrid, TorBox, Premiumize or AllDebrid. Or just films already on your PC.
+- **A free TMDB key** for the posters, descriptions and trailers.
 
-This page only holds the finished app. KaosHub's code is private. © 2026 MysticGamingStudios. All rights reserved: see the licence shown when you install.
+That's it. The setup guide in the app shows you where to get each one, step by step, and there's a setup video too. Extras like Trakt, YouTube and Stremio add-ons are all optional.
 
-## Open-source programs included
+---
+
+## ✨ A whole new look
+
+<img src="screenshots/rooms.jpg" alt="Every section has its own room" width="100%">
+
+Every section has its own room, with its own 3D icons, so you always know where you are.
+
+---
+
+## 🎬 Films & shows
+
+<table>
+<tr>
+<td width="50%"><img src="screenshots/home.jpg" alt="Home"><br><b>Everything, the moment you sit down.</b> Carry on where you left off, with new arrivals, trailers and picks made for you.</td>
+<td width="50%"><img src="screenshots/title.jpg" alt="Film page"><br><b>Know before you watch.</b> Trailers, the cast, age ratings and picture quality. Shows have every season and episode in order.</td>
+</tr>
+<tr>
+<td><img src="screenshots/library.jpg" alt="Library"><br><b>Your whole library, sorted.</b> By genre, with filters for length, year, 4K, HDR and what you haven't seen. Anime has its own section.</td>
+<td><img src="screenshots/collections.jpg" alt="Collections"><br><b>Every saga, every star.</b> Film series in the right order, and a page for every actor you love.</td>
+</tr>
+<tr>
+<td><img src="screenshots/player.jpg" alt="Player"><br><b>A proper cinema player.</b> 4K, HDR and Dolby Vision, Dolby Atmos and DTS:X to your receiver, and it tells you what time the film ends.</td>
+<td><img src="screenshots/streams.jpg" alt="Add-ons"><br><b>More to watch, with your add-ons.</b> Add your own Stremio add-ons. Best stream picks the best one, and tries the next if one is broken.</td>
+</tr>
+</table>
+
+- **Skip intro, up next:** skip intros and recaps with one press, and the next episode starts by itself.
+- **Subtitles found for you:** pick a language and KaosHub finds them.
+- **Your own cinema:** the lights dim and the curtains open when the film starts.
+- **Never miss a release:** reminders when something comes out, and "Tell me when it's ready" for films you're waiting for.
+- **Download for later:** watch without Wi-Fi, or let your PC download overnight and send it to your phone.
+
+---
+
+## 📺 Live TV, sport & YouTube
+
+<table>
+<tr>
+<td width="33%"><img src="screenshots/livetv.jpg" alt="Live TV"><br><b>Live TV, with a real guide.</b> Free channels, what's on now and next, plus your own IPTV list.</td>
+<td width="33%"><img src="screenshots/football.jpg" alt="Football"><br><b>Live football.</b> Scores, results and tables, with goal alerts for your team.</td>
+<td width="33%"><img src="screenshots/youtube.jpg" alt="YouTube"><br><b>YouTube on the big screen.</b> Your channels' latest videos, with everyone's own sign-in.</td>
+</tr>
+</table>
+
+---
+
+## 🎮 Games, music & fun
+
+<table>
+<tr>
+<td width="50%"><img src="screenshots/gaming.jpg" alt="Gaming"><br><b>Games and live streams.</b> Your PC games on one shelf, Twitch, upcoming releases and friends online.</td>
+<td width="50%"><img src="screenshots/emulators.jpg" alt="Retro games"><br><b>The classics, back again.</b> Play the retro games you own, with a controller, from the sofa.</td>
+</tr>
+<tr>
+<td><img src="screenshots/music.jpg" alt="Music"><br><b>Turn it up.</b> YouTube Music, Spotify and thousands of free radio stations that keep playing while you browse.</td>
+<td><img src="screenshots/karaoke.jpg" alt="Karaoke"><br><b>A real karaoke machine.</b> Up to four singers with phones or mics. The words light up and you get a score.</td>
+</tr>
+<tr>
+<td><img src="screenshots/quiz.jpg" alt="Quiz"><br><b>Name that tune.</b> Music, film, TV and family quizzes for up to four players, with a weekly quiz night table.</td>
+<td><img src="screenshots/books.jpg" alt="Podcasts and books"><br><b>Something to listen to.</b> Podcasts with new episodes, and books read aloud to the whole family.</td>
+</tr>
+</table>
+
+---
+
+## 🤖 Meet Jarvis
+
+<table>
+<tr>
+<td width="50%"><img src="screenshots/jarvis.jpg" alt="Jarvis"></td>
+<td width="50%"><img src="screenshots/smarthome.jpg" alt="Smart home"></td>
+</tr>
+</table>
+
+Just say **"Jarvis"**. Ask for a film, the weather or the football score, or just have a chat. He walks over and points at what you asked for, knows each person's voice, and keeps listening until you're done.
+
+- **He gets to know you:** see what he's learned, teach him more, or make him forget. Every profile has its own.
+- **Your house, by voice:** lights, heating, TVs, speakers and more, through Home Assistant.
+- **One word, lots done:** say "movie night" and he dims the lights, turns on the TV and opens your list.
+- **Point, pinch, play:** control KaosHub with your hands using a webcam or your phone's camera. Nothing leaves your device.
+- **He's got moves:** ask him to dance, do the robot, karate or a bow.
+
+---
+
+## 👨‍👩‍👧 For the whole family
+
+<table>
+<tr>
+<td width="33%"><img src="screenshots/family.jpg" alt="Profiles"><br><b>A profile for everyone.</b> Own lists, history and picks. Kids profiles only show what's right for them.</td>
+<td width="33%"><img src="screenshots/movienight.jpg" alt="Movie night"><br><b>Let the family vote.</b> Everyone picks on their phone, and the winner starts on the big screen.</td>
+<td width="33%"><img src="screenshots/party.jpg" alt="Watch party"><br><b>Watch together, apart.</b> Watch with friends in sync, with chat and reactions.</td>
+</tr>
+</table>
+
+- **Easy mode:** bigger words, just the four main sections and one big Play button. Perfect for grandparents.
+- **Wrapped:** look back on your year of watching.
+
+---
+
+## 📱 On every screen
+
+<img src="screenshots/devices.jpg" alt="Phones, tablets and TVs" width="100%">
+
+Your PC is the home server. Android phones, tablets and Android TV link to it with a QR code and pick up where you left off: pause on your phone, and the TV asks if you want to carry on from the same place. Kodi works too, and **Xbox is coming soon**.
+
+---
+
+## 🔒 Private and safe
+
+- Your keys stay **encrypted on your PC**. They're never sent to your other devices or anywhere else.
+- **Signed updates:** KaosHub only installs updates that carry its own signature.
+- **Premium keys** are signed too, so they can't be faked.
+- **Backups** you can save to a USB stick.
+
+---
+
+## 📄 About this page
+
+This page only holds the finished app. KaosHub's code is private.
+
+© 2026 MysticGamingStudios. All rights reserved. KaosHub is licensed, not sold: see the licence shown when you install. Pictures on this page use made-up films.
+
+<details>
+<summary><b>Open-source programs included</b></summary>
 
 KaosHub for Windows comes with these free open-source programs, unchanged. Each one belongs to its own makers and keeps its own licence. Their source code is at:
 
@@ -39,3 +182,5 @@ KaosHub for Windows comes with these free open-source programs, unchanged. Each 
 - Flycast: https://github.com/flyinghead/flycast
 
 No games, BIOS files or game keys are included. Use only games you own.
+
+</details>
