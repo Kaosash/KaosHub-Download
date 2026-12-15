@@ -14,6 +14,7 @@
   <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/Kaosash/KaosHub-Download?label=Download&style=for-the-badge&color=3b82f6" alt="Download the latest version"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0ea5e9?style=for-the-badge" alt="Windows 10 and 11">
   <img src="https://img.shields.io/badge/Android-phone%20%7C%20tablet%20%7C%20TV-22c55e?style=for-the-badge" alt="Android phone, tablet and TV">
+  <a href="https://paypal.me/kaosstore57"><img src="https://img.shields.io/badge/Donate-PayPal-f59e0b?style=for-the-badge&logo=paypal&logoColor=white" alt="Donate with PayPal"></a>
 </p>
 
 ## 🎥 See it in action
@@ -55,9 +56,9 @@ That's it. The setup guide in the app shows you where to get each one, step by s
 | | 🆓 **Free** | 👑 **Premium** |
 | --- | :---: | :---: |
 | Home, Movies, TV Shows | ✅ | ✅ |
-| Favourite Actors and My List | ✅ | ✅ |
+| 3D Films, Anime and My List | ✅ | ✅ |
 | Profiles | Up to 5 | Unlimited |
-| Collections and Anime | ❌ | ✅ |
+| Collections and Favourite Actors | ❌ | ✅ |
 | Live TV, football and YouTube | ❌ | ✅ |
 | Music, podcasts, radio and books | ❌ | ✅ |
 | Gaming and retro games | ❌ | ✅ |
@@ -113,7 +114,7 @@ Every section has its own room, with its own 3D icons, so you always know where 
 <td width="50%"><img src="screenshots/title.jpg" alt="Film page"><br><b>Know before you watch.</b> Trailers, the cast, age ratings and picture quality. Shows have every season and episode in order.</td>
 </tr>
 <tr>
-<td><img src="screenshots/library.jpg" alt="Library"><br><b>Your whole library, sorted.</b> By genre, with filters for length, year, 4K, HDR and what you haven't seen. Anime has its own section.</td>
+<td><img src="screenshots/library.jpg" alt="Library"><br><b>Your whole library, sorted.</b> By genre, with filters for length, year, 4K, HDR and what you haven't seen. Anime and 3D Films have their own sections.</td>
 <td><img src="screenshots/collections.jpg" alt="Collections"><br><b>Every saga, every star.</b> Film series in the right order, and a page for every actor you love.</td>
 </tr>
 <tr>
@@ -126,6 +127,7 @@ Every section has its own room, with its own 3D icons, so you always know where 
 - **Subtitles found for you:** pick a language and KaosHub finds them.
 - **Your own cinema:** the lights dim and the curtains open when the film starts.
 - **Never miss a release:** reminders when something comes out, and "Tell me when it's ready" for films you're waiting for.
+- **3D Films:** a section with only your 3D films (side-by-side, top-and-bottom or Blu-ray 3D). Play there always plays the 3D copy, ready for your 3D TV, projector or VR headset. Free for everyone.
 - **Download for later:** watch without Wi-Fi, or let your PC download overnight and send it to your phone.
 
 ---
@@ -209,6 +211,18 @@ Just say **"Jarvis"**. Ask for a film, the weather or the football score, or jus
 - **Signed updates:** KaosHub only installs updates that carry its own signature.
 - **Premium keys** are signed too, so they can't be faked.
 - **Backups** you can save to a USB stick.
+
+---
+
+## ❤️ Help KaosHub grow
+
+KaosHub is made by one small studio. If you enjoy it, a donation of any amount helps pay for new features, fixes and the Xbox version.
+
+<p align="center">
+  <a href="https://paypal.me/kaosstore57"><img src="https://img.shields.io/badge/Donate-PayPal-f59e0b?style=for-the-badge&logo=paypal&logoColor=white" alt="Donate with PayPal"></a>
+</p>
+
+Type any amount you like. A donation is a thank-you: it doesn't unlock Premium (for that, use **Settings → Premium → Pay** in the app).
 
 ---
 
