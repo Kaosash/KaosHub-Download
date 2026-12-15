@@ -40,7 +40,7 @@ Get the newest version from **[Releases](../../releases/latest)**:
 - **One cloud service** for your films and shows: Real-Debrid, TorBox, Premiumize or AllDebrid. Or just films already on your PC.
 - **A free TMDB key** for the posters, descriptions and trailers.
 
-**You don't need a home server.** KaosHub works on its own on a PC, a phone, a tablet or an Android TV. A PC at home is only needed if you want your devices to share one library, one Premium and carry on where you left off (see [On every screen](#-on-every-screen)).
+**You don't need a home server.** KaosHub works on its own on a PC, a phone, a tablet or an Android TV. A PC at home is only needed if you want your devices to share one library and carry on where you left off. Sharing Premium works without one (see [On every screen](#-on-every-screen)).
 
 That's it. The setup guide in the app shows you where to get each one, step by step, and there's a setup video too. Extras like Trakt, YouTube and Stremio add-ons are all optional.
 
@@ -69,17 +69,21 @@ That's it. The setup guide in the app shows you where to get each one, step by s
 | :---: | :---: | :---: |
 | **£3** a month | **£24** a year | **£140** once, for life |
 
-One Premium covers your whole home: the PC and up to 4 more devices on your home Wi-Fi.
+One Premium covers your whole home: the device with the key and up to 4 more (see below).
 
-### Premium without a home server
+### One key, 5 devices: no home server needed
 
-No PC at home? No problem. Each phone, tablet or TV then works on its own:
+One Premium key works on **5 devices in the same home**: the device with the key and up to 4 more. The device with the key can be a **Windows PC, an Android phone, a tablet or an Android TV**. You don't need a PC or a home server.
 
-- **It has its own home code.** Find it in **Settings → Premium** on that device.
-- **It gets its own 7-day free trial.**
-- **It needs its own Premium key.** Tap Pay on that device, and the key you get back is made for that device's home code. Paste it in on that device.
-- **Got more than one device and no PC?** Each one needs its own Premium (use each device's home code), or add a PC later and share one Premium with up to 4 devices.
-- Keep **Android System WebView** up to date (Play Store) so the phone can check its key.
+1. Put your Premium key on one device (**Settings → Premium**).
+2. On each other device, open **Settings → Premium** and tap **Use Premium from a device at home**, while the device with the key is on with KaosHub open and you're on the same Wi-Fi.
+3. That's it. The device with the key lists everyone using it, and you can remove one at any time.
+
+**Out and about?** Shared Premium keeps working on mobile data or any other Wi-Fi: on the bus, at work or on holiday. Each device just needs to be on your **home Wi-Fi once every 14 days**, with KaosHub open, so it can check in with the device that has the key. It does this by itself, and KaosHub reminds you 3 days before. A device that hasn't been home for 14 days goes back to Free until it's home again.
+
+> 📺 **Tip:** an Android TV box is the best device to hold the key. It stays at home and is usually on, so your phones check in without you thinking about it.
+
+**On its own:** a device that isn't sharing has its own home code (**Settings → Premium**), its own 7-day free trial, and can have its own key. Keep **Android System WebView** up to date (Play Store) so phones can check their key.
 
 ### How to get Premium
 
