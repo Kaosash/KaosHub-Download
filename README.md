@@ -139,7 +139,7 @@ Every section has its own room, with its own 3D icons, so you always know where 
 <td><img src="screenshots/collections.jpg" alt="Collections"><br><b>Every saga, every star.</b> Film series in the right order, and a page for every actor you love.</td>
 </tr>
 <tr>
-<td><img src="screenshots/player.jpg" alt="Player"><br><b>A proper cinema player.</b> 4K, HDR and Dolby Vision, Dolby Atmos and DTS:X to your receiver, and it tells you what time the film ends.</td>
+<td><img src="screenshots/player.jpg" alt="Player"><br><b>A proper cinema player.</b> 4K, HDR and Dolby Vision, Dolby Atmos and DTS:X to your receiver (with a speaker test for stereo, 5.1 and 7.1, and a proper Dolby Atmos test in Settings), and it tells you what time the film ends.</td>
 <td><img src="screenshots/streams.jpg" alt="Add-ons"><br><b>More to watch, with your add-ons.</b> Add your own Stremio add-ons. Best stream picks the best one, and tries the next if one is broken.</td>
 </tr>
 </table>
