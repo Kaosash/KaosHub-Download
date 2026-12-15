@@ -40,6 +40,8 @@ Get the newest version from **[Releases](../../releases/latest)**:
 - **One cloud service** for your films and shows: Real-Debrid, TorBox, Premiumize or AllDebrid. Or just films already on your PC.
 - **A free TMDB key** for the posters, descriptions and trailers.
 
+**You don't need a home server.** KaosHub works on its own on a PC, a phone, a tablet or an Android TV. A PC at home is only needed if you want your devices to share one library, one Premium and carry on where you left off (see [On every screen](#-on-every-screen)).
+
 That's it. The setup guide in the app shows you where to get each one, step by step, and there's a setup video too. Extras like Trakt, YouTube and Stremio add-ons are all optional.
 
 ---
@@ -68,6 +70,16 @@ That's it. The setup guide in the app shows you where to get each one, step by s
 | **£3** a month | **£24** a year | **£140** once, for life |
 
 One Premium covers your whole home: the PC and up to 4 more devices on your home Wi-Fi.
+
+### Premium without a home server
+
+No PC at home? No problem. Each phone, tablet or TV then works on its own:
+
+- **It has its own home code.** Find it in **Settings → Premium** on that device.
+- **It gets its own 7-day free trial.**
+- **It needs its own Premium key.** Tap Pay on that device, and the key you get back is made for that device's home code. Paste it in on that device.
+- **Got more than one device and no PC?** Each one needs its own Premium (use each device's home code), or add a PC later and share one Premium with up to 4 devices.
+- Keep **Android System WebView** up to date (Play Store) so the phone can check its key.
 
 ### How to get Premium
 
@@ -181,7 +193,7 @@ Just say **"Jarvis"**. Ask for a film, the weather or the football score, or jus
 
 <img src="screenshots/devices.jpg" alt="Phones, tablets and TVs" width="100%">
 
-Your PC is the home server. Android phones, tablets and Android TV link to it with a QR code and pick up where you left off: pause on your phone, and the TV asks if you want to carry on from the same place. Kodi works too, and **Xbox is coming soon**.
+**A home server is optional.** Every device works on its own. If you have a Windows PC, it can be your home server: Android phones, tablets and Android TV link to it with a QR code and pick up where you left off: pause on your phone, and the TV asks if you want to carry on from the same place. Kodi works too, and **Xbox is coming soon**.
 
 ---
 
