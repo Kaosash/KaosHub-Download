@@ -16,6 +16,12 @@
   <img src="https://img.shields.io/badge/Android-phone%20%7C%20tablet%20%7C%20TV-22c55e?style=for-the-badge" alt="Android phone, tablet and TV">
 </p>
 
+## 🎥 See it in action
+
+<a href="https://github.com/Kaosash/KaosHub-Download/releases/download/showcase/KaosHub-Showcase.mp4"><img src="screenshots/showcase.jpg" alt="Watch the KaosHub showcase video" width="100%"></a>
+
+<p align="center"><a href="https://github.com/Kaosash/KaosHub-Download/releases/download/showcase/KaosHub-Showcase.mp4"><b>▶ Watch the showcase video</b></a> (6 minutes, 141 MB)</p>
+
 ---
 
 ## ⬇️ Download
