@@ -127,7 +127,7 @@ Every section has its own room, with its own 3D icons, so you always know where 
 - **Subtitles found for you:** pick a language and KaosHub finds them.
 - **Your own cinema:** the lights dim and the curtains open when the film starts.
 - **Never miss a release:** reminders when something comes out, and "Tell me when it's ready" for films you're waiting for.
-- **3D Films:** a section with only your 3D films (side-by-side, top-and-bottom or Blu-ray 3D). Play there always plays the 3D copy, ready for your 3D TV, projector or VR headset. Free for everyone.
+- **3D Films:** a section with only your 3D films (side-by-side, top-and-bottom or Blu-ray 3D). Play there always plays the 3D copy, ready for your 3D TV, projector or VR headset. It also shows more films made in 3D (popular, newest and best-loved), and Best stream there only plays a 3D version from your add-ons. Free for everyone.
 - **Download for later:** watch without Wi-Fi, or let your PC download overnight and send it to your phone.
 
 ---
