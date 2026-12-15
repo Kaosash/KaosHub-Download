@@ -34,18 +34,28 @@ Get the newest version from **[Releases](../../releases/latest)**:
 | 🖥️ **Windows PC** | `KaosHub-Install-<version>.exe` | Open it and press **Install**. Jarvis shows you around while it installs. |
 | 📱 **Android phone, tablet or TV** | `KaosHub-<version>.apk` | Open it on the device. Android asks you once to allow installing it. |
 
+**Windows shows a blue warning?** "Windows protected your PC" appears because KaosHub is made by one person without a paid code-signing certificate. Press **More info**, then **Run anyway**. Every KaosHub update is still checked against KaosHub's own signature before it installs.
+
 **Download size:** about 1 GB for Windows, because it carries the optional OrcaSlicer installer (tick the box if you want it). The Android app is about 90 MB.
 
 **Already have KaosHub?** You don't need to do anything. It updates itself from here: the new version downloads quietly and goes in when nobody's using KaosHub. Every update is signed, and KaosHub refuses anything without the KaosHub signature.
 
 ### What you need
 
-- **One cloud service** for your films and shows: Real-Debrid, TorBox, Premiumize or AllDebrid. Or just films already on your PC.
-- **A free TMDB key** for the posters, descriptions and trailers.
+- **A free TMDB key** for every film and show: posters, descriptions and trailers. That's the only thing you need.
+- **Optional: a cloud service** for your own library: Real-Debrid, TorBox, Premiumize or AllDebrid. Or films already on your PC.
+- **Optional: Stremio add-ons** to play films and shows. They work **without Real-Debrid** when the add-on gives direct video links.
+
+**No keys yet? Skip the setup.** Press **Skip for now** and look around first: Live TV, free TV apps, quizzes and the 7-day free trial work straight away. The setup is in Settings → Setup guide whenever you're ready.
+
+<table><tr>
+<td width="50%"><img src="screenshots/setup-skip.jpg" alt="The setup, with Skip for now"><br><b>Skip for now.</b> The setup says what's needed (just a free TMDB key) and what's optional. No keys yet? Skip it.</td>
+<td width="50%"><img src="screenshots/look-around.jpg" alt="Look around first"><br><b>Look around first.</b> What works straight away, and the 7-day free trial.</td>
+</tr></table>
 
 **You don't need a home server.** KaosHub works on its own on a PC, a phone, a tablet or an Android TV. A PC at home is only needed if you want your devices to share one library and carry on where you left off. Sharing Premium works without one (see [On every screen](#-on-every-screen)).
 
-That's it. The setup guide in the app shows you where to get each one, step by step, and there's a setup video too. Skip it if you don't need it, and open it again any time in Settings → Setup guide: it also covers films on your own PC, profiles, Jarvis, Free or Premium, emulators, and fixes for when something isn't working. Extras like Trakt, YouTube and Stremio add-ons are all optional.
+The setup guide in the app shows you where to get each one, step by step, and there's a setup video too. Skip it if you don't need it, and open it again any time in Settings → Setup guide: it also covers films on your own PC, profiles, Jarvis, Free or Premium, emulators, and fixes for when something isn't working. Extras like Trakt, YouTube and Stremio add-ons are all optional.
 
 **Smooth on every screen.** On TVs, TV sticks and older phones or PCs, KaosHub turns on Smooth mode by itself so menus and scrolling don't lag (Settings → General).
 
@@ -211,6 +221,7 @@ Just say **"Jarvis"**. Ask for a film, the weather or the football score, or jus
 </tr>
 </table>
 
+- **Profile PINs:** lock any profile with a 4-number PIN, so kids can't open the grown-ups' profiles.
 - **Easy mode:** bigger words, just the four main sections and one big Play button. Perfect for grandparents.
 - **Wrapped:** look back on your year of watching.
 
@@ -231,6 +242,9 @@ Just say **"Jarvis"**. Ask for a film, the weather or the football score, or jus
 - **Signed updates:** KaosHub only installs updates that carry its own signature.
 - **Premium keys** are signed too, so they can't be faked.
 - **Backups** you can save to a USB stick.
+- **What it sends, and where:** only to the services you set up, to do their job (TMDB for posters, your cloud service for your films, add-ons, Trakt or your TV provider if you add them). The weather sends the town you pick to Open-Meteo. Jarvis AI, only if you turn it on, sends what you ask to the AI service you choose.
+- **No adverts, no tracking, no analytics,** and no KaosHub account. Your watch history and library are never sent to KaosHub's maker.
+- **Feedback and problem reports** go out only when you press Send, and you see everything in them first. The full list is in Settings → Help & support.
 
 ---
 
