@@ -34,6 +34,8 @@ Get the newest version from **[Releases](../../releases/latest)**:
 | 🖥️ **Windows PC** | `KaosHub-Install-<version>.exe` | Open it and press **Install**. Jarvis shows you around while it installs. |
 | 📱 **Android phone, tablet or TV** | `KaosHub-<version>.apk` | Open it on the device. Android asks you once to allow installing it. |
 
+**Download size:** about 1 GB for Windows, because it carries the optional OrcaSlicer installer (tick the box if you want it). The Android app is about 90 MB.
+
 **Already have KaosHub?** You don't need to do anything. It updates itself from here: the new version downloads quietly and goes in when nobody's using KaosHub. Every update is signed, and KaosHub refuses anything without the KaosHub signature.
 
 ### What you need
@@ -224,6 +226,7 @@ Just say **"Jarvis"**. Ask for a film, the weather or the football score, or jus
 
 ## 🔒 Private and safe
 
+- **No content included:** KaosHub doesn't come with any films, shows or channels. It plays your own files and the services and TV provider you already pay for.
 - Your keys stay **encrypted on your PC**. They're never sent to your other devices or anywhere else.
 - **Signed updates:** KaosHub only installs updates that carry its own signature.
 - **Premium keys** are signed too, so they can't be faked.
