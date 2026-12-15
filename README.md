@@ -64,8 +64,16 @@ That's it. The setup guide in the app shows you where to get each one, step by s
 | Music, podcasts, radio and books | ❌ | ✅ |
 | Gaming and retro games | ❌ | ✅ |
 | Karaoke and quiz games | ❌ | ✅ |
+| 3D printing: your printer, MakerWorld inside the app, OrcaSlicer in one press | ❌ | ✅ |
 | Jarvis, your voice assistant | ❌ | ✅ |
 | Your PC, phones, tablets and TVs | ✅ | ✅ |
+
+> **OrcaSlicer:** the KaosHub installer can install [OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer) for you too: tick the box on its first page. OrcaSlicer is free and made by the OrcaSlicer team (GNU AGPL v3); KaosHub carries their own installer unchanged.
+
+<table><tr>
+<td width="50%"><img src="screenshots/printer-models.jpg" alt="3D Printer page"><br><b>3D printing.</b> Models to print, MakerWorld inside the app, and My Files for your own models.</td>
+<td width="50%"><img src="screenshots/printer-orca.jpg" alt="Print it in OrcaSlicer or with KaosHub"><br><b>Print your way.</b> Press print and pick: open it in OrcaSlicer, or let KaosHub send it to your printer.</td>
+</tr></table>
 
 ### Prices
 
