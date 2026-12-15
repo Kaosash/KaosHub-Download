@@ -18,9 +18,9 @@
 
 ## 🎥 See it in action
 
-<a href="https://github.com/Kaosash/KaosHub-Download/releases/download/showcase/KaosHub-Showcase.mp4"><img src="screenshots/showcase.jpg" alt="Watch the KaosHub showcase video" width="100%"></a>
+<a href="https://www.youtube.com/watch?v=lsmrXgnWYdc"><img src="screenshots/showcase.jpg" alt="Watch the KaosHub showcase on YouTube" width="100%"></a>
 
-<p align="center"><a href="https://github.com/Kaosash/KaosHub-Download/releases/download/showcase/KaosHub-Showcase.mp4"><b>▶ Watch the showcase video</b></a> (6 minutes, 71 MB): the real app, every section and setting, with Jarvis saying what each part does</p>
+<p align="center"><a href="https://www.youtube.com/watch?v=lsmrXgnWYdc"><b>▶ Watch the showcase on YouTube</b></a> (6 minutes): the real app, every section and setting, with Jarvis saying what each part does<br><sub>Or <a href="https://github.com/Kaosash/KaosHub-Download/releases/download/showcase/KaosHub-Showcase.mp4">download the video</a> (71 MB)</sub></p>
 
 ---
 
