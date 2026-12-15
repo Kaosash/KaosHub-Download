@@ -20,7 +20,7 @@
 
 <a href="https://github.com/Kaosash/KaosHub-Download/releases/download/showcase/KaosHub-Showcase.mp4"><img src="screenshots/showcase.jpg" alt="Watch the KaosHub showcase video" width="100%"></a>
 
-<p align="center"><a href="https://github.com/Kaosash/KaosHub-Download/releases/download/showcase/KaosHub-Showcase.mp4"><b>▶ Watch the showcase video</b></a> (6 minutes, 141 MB)</p>
+<p align="center"><a href="https://github.com/Kaosash/KaosHub-Download/releases/download/showcase/KaosHub-Showcase.mp4"><b>▶ Watch the showcase video</b></a> (6 minutes, 71 MB): the real app, every section and setting, with Jarvis saying what each part does</p>
 
 ---
 
@@ -42,7 +42,9 @@ Get the newest version from **[Releases](../../releases/latest)**:
 
 **You don't need a home server.** KaosHub works on its own on a PC, a phone, a tablet or an Android TV. A PC at home is only needed if you want your devices to share one library and carry on where you left off. Sharing Premium works without one (see [On every screen](#-on-every-screen)).
 
-That's it. The setup guide in the app shows you where to get each one, step by step, and there's a setup video too. Extras like Trakt, YouTube and Stremio add-ons are all optional.
+That's it. The setup guide in the app shows you where to get each one, step by step, and there's a setup video too. Skip it if you don't need it, and open it again any time in Settings → Setup guide: it also covers films on your own PC, profiles, Jarvis, Free or Premium, emulators, and fixes for when something isn't working. Extras like Trakt, YouTube and Stremio add-ons are all optional.
+
+**Smooth on every screen.** On TVs, TV sticks and older phones or PCs, KaosHub turns on Smooth mode by itself so menus and scrolling don't lag (Settings → General).
 
 ---
 
@@ -145,7 +147,7 @@ Every section has its own room, with its own 3D icons, so you always know where 
 <table>
 <tr>
 <td width="50%"><img src="screenshots/gaming.jpg" alt="Gaming"><br><b>Games and live streams.</b> Your PC games on one shelf, Twitch, upcoming releases and friends online.</td>
-<td width="50%"><img src="screenshots/emulators.jpg" alt="Retro games"><br><b>The classics, back again.</b> Play the retro games you own, with a controller, from the sofa.</td>
+<td width="50%"><img src="screenshots/emulators.jpg" alt="Retro games"><br><b>The classics, back again.</b> Play the retro games you own, with a controller, from the sofa. A ready-made folder for every console's games and BIOS files, and a step-by-step guide.</td>
 </tr>
 <tr>
 <td><img src="screenshots/music.jpg" alt="Music"><br><b>Turn it up.</b> YouTube Music, Spotify and thousands of free radio stations that keep playing while you browse.</td>
@@ -239,5 +241,7 @@ KaosHub for Windows comes with these free open-source programs, unchanged. Each 
 - Flycast: https://github.com/flyinghead/flycast
 
 No games, BIOS files or game keys are included. Use only games you own.
+
+KaosHub makes a folder for each console in **Documents\\KaosHub Games**, and BIOS folders in **Documents\\KaosHub Games\\BIOS** (PlayStation 2 needs one; PlayStation and Saturn work better with one). Put the BIOS from your own console there and KaosHub copies it into the emulator for you. Open them from the Emulators section or **Settings → Emulators**, which also has the full how-to.
 
 </details>
