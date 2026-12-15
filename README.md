@@ -57,9 +57,10 @@ That's it. The setup guide in the app shows you where to get each one, step by s
 | --- | :---: | :---: |
 | Home, Movies, TV Shows | ✅ | ✅ |
 | 3D Films, Anime and My List | ✅ | ✅ |
+| Live TV with your own TV provider and the TV guide | ✅ | ✅ |
 | Profiles | Up to 5 | Unlimited |
 | Collections and Favourite Actors | ❌ | ✅ |
-| Live TV, football and YouTube | ❌ | ✅ |
+| Football and YouTube | ❌ | ✅ |
 | Music, podcasts, radio and books | ❌ | ✅ |
 | Gaming and retro games | ❌ | ✅ |
 | Karaoke and quiz games | ❌ | ✅ |
@@ -141,6 +142,14 @@ Every section has its own room, with its own 3D icons, so you always know where 
 <td width="33%"><img src="screenshots/youtube.jpg" alt="YouTube"><br><b>YouTube on the big screen.</b> Your channels' latest videos, with everyone's own sign-in.</td>
 </tr>
 </table>
+
+<p align="center"><img src="screenshots/livetv-guide.jpg" alt="Live TV: your channels sorted like Sky, with favourites and the full TV guide" width="100%"><br><i>Your channels sorted like Sky, with favourites and the full TV guide (made-up channels).</i></p>
+
+- **Free for everyone:** Live TV, your provider and the TV guide are part of Free.
+- **Your own TV provider:** add an Xtream Codes login or an M3U playlist and get your channels, films and series with the full TV guide.
+- **Sorted like Sky:** your channels go into Entertainment, Movies, Sports, News, Documentaries, Kids and Music by themselves. Nothing to set up.
+- **Favourite channels:** press the star next to a channel to keep it in Favourites. Each profile has its own.
+- **Watch again:** if your provider keeps past programmes, pick one from earlier in the guide to watch it.
 
 ---
 
