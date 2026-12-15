@@ -44,6 +44,41 @@ That's it. The setup guide in the app shows you where to get each one, step by s
 
 ---
 
+## 💎 Free or Premium
+
+**Try Premium free for 7 days.** Every section, Jarvis and unlimited profiles. No payment needed, and it simply ends after 7 days (once per home). Start it in the app: **Settings → Premium → Start free trial**.
+
+| | 🆓 **Free** | 👑 **Premium** |
+| --- | :---: | :---: |
+| Home, Movies, TV Shows | ✅ | ✅ |
+| Favourite Actors and My List | ✅ | ✅ |
+| Profiles | Up to 5 | Unlimited |
+| Collections and Anime | ❌ | ✅ |
+| Live TV, football and YouTube | ❌ | ✅ |
+| Music, podcasts, radio and books | ❌ | ✅ |
+| Gaming and retro games | ❌ | ✅ |
+| Karaoke and quiz games | ❌ | ✅ |
+| Jarvis, your voice assistant | ❌ | ✅ |
+| Your PC, phones, tablets and TVs | ✅ | ✅ |
+
+### Prices
+
+| Monthly | Yearly | Lifetime |
+| :---: | :---: | :---: |
+| **£3** a month | **£24** a year | **£140** once, for life |
+
+One Premium covers your whole home: the PC and up to 4 more devices on your home Wi-Fi.
+
+### How to get Premium
+
+1. In KaosHub, open **Settings → Premium** and tap **Pay** on the plan you want.
+2. Pay on the [KaosHub PayPal page](https://www.paypal.com/biz/profile/kaosstore57). KaosHub copies a note with your plan and your **home code**. Paste it into the PayPal message.
+3. You get your **Premium key** back. Paste it into **Settings → Premium**, and every section opens.
+
+🎁 **Give it as a gift:** in **Settings → Premium → Give Premium as a gift**, type the other home's code, pick a plan and pay. They get their own key.
+
+---
+
 ## ✨ A whole new look
 
 <img src="screenshots/rooms.jpg" alt="Every section has its own room" width="100%">
