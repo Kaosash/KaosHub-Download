@@ -241,6 +241,9 @@ Just say **"Jarvis"**. Ask for a film, the weather or the football score, or jus
 
 **A home server is optional.** Every device works on its own. If you have a Windows PC, it can be your home server: Android phones, tablets and Android TV link to it with a QR code and pick up where you left off: pause on your phone, and the TV asks if you want to carry on from the same place. Kodi works too, and **Xbox is coming soon**.
 
+
+**More than one monitor?** Pick the screen KaosHub opens on, like your TV, in Settings → General → Start-up & window.
+
 ---
 
 ## 🔒 Private and safe
