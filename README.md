@@ -173,6 +173,8 @@ Every section has its own room and its own glowing icon, so you always know wher
 - **Sorted like Sky:** your channels go into Entertainment, Movies, Sports, News, Documentaries, Kids and Music by themselves. Nothing to set up.
 - **Favourite channels:** press the star next to a channel to keep it in Favourites. Each profile has its own.
 - **Watch again:** if your provider keeps past programmes, pick one from earlier in the guide to watch it.
+- **Like a TV box:** big tiles (TV Guide, My Recordings, Sports, Free TV), a full-screen guide with the live picture in the corner, channel numbers (type one, or up / down in the player) and a channel banner with what's on now and next. Change channel with an Xbox / PlayStation controller (d-pad up / down, A for what's on) or a TV remote's Channel + / − buttons. Your provider's channels and guide stay apart from the free channels (Plex, Pluto TV, Tubi), which have their own Free TV screen.
+- **Record live TV (PC):** record what's on now, pick a programme in the guide, or record a whole series. Everything is in **My Recordings**, saved in Videos\KaosHub Recordings. KaosHub needs to be open (or in the tray) to record, and only channels from your own TV playlist can be recorded.
 
 ---
 
