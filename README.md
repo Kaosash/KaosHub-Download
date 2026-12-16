@@ -123,7 +123,7 @@ One Premium key works on **5 devices in the same home**: the device with the key
 
 <img src="screenshots/rooms.jpg" alt="Every section has its own room" width="100%">
 
-Every section has its own room and its own glowing icon, so you always know where you are. KaosHub opens with its own start-up film (press any key to skip).
+Every section has its own room and its own glowing icon, so you always know where you are. KaosHub opens with its own start-up film (press any key to skip). Pick your own colour for each profile: blue, purple, pink, red, green or gold.
 
 ---
 
@@ -231,7 +231,7 @@ Just say **"Jarvis"**. Ask for a film, the weather or the football score, or jus
 - **Your own photo:** use a photo from your PC or phone as your profile picture.
 - **Profile PINs:** lock any profile with a 4-number PIN, so kids can't open the grown-ups' profiles.
 - **Easy mode:** bigger words, just the four main sections and one big Play button. Perfect for grandparents.
-- **Wrapped:** look back on your year of watching.
+- **Wrapped:** look back on your year of watching, and share it as a picture card. Every badge you earn can be shared too.
 
 ---
 
@@ -241,6 +241,8 @@ Just say **"Jarvis"**. Ask for a film, the weather or the football score, or jus
 
 **A home server is optional.** Every device works on its own. If you have a Windows PC, it can be your home server: Android phones, tablets and Android TV link to it with a QR code and pick up where you left off: pause on your phone, and the TV asks if you want to carry on from the same place. Kodi works too, and **Xbox is coming soon**.
 
+
+**Android home screen widget:** Continue watching sits on your phone's home screen. Tap it to carry on.
 
 **More than one monitor?** Pick the screen KaosHub opens on, like your TV, in Settings → General → Start-up & window.
 
