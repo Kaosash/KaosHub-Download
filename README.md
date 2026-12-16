@@ -123,7 +123,7 @@ One Premium key works on **5 devices in the same home**: the device with the key
 
 <img src="screenshots/rooms.jpg" alt="Every section has its own room" width="100%">
 
-Every section has its own room and its own glowing icon, so you always know where you are. KaosHub opens with its own start-up film (press any key to skip). Pick your own colour for each profile: blue, purple, pink, red, green or gold. On Movies and Shows, **Arrange rows** lets each profile hide rows, change their order, and **make its own rows**: pick genres, years, a lowest score, length and order (for example "Best Rated 90s Comedy Movies"). KaosHub speaks English, Spanish, French, German and Portuguese: it follows your device, or pick one in Settings → General → Language.
+Every section has its own room and its own glowing icon, so you always know where you are. KaosHub opens with its own start-up film (press any key to skip). Pick your own colour for each profile: blue, purple, pink, red, green or gold. On a PC the menu on the left hides so pages get the whole screen: move the mouse to the left edge (or press left on a controller) to open it. On Movies and Shows, **Arrange rows** lets each profile hide rows, change their order, and **make its own rows**: pick genres, years, a lowest score, length and order (for example "Best Rated 90s Comedy Movies"). KaosHub speaks English, Spanish, French, German and Portuguese: it follows your device, or pick one in Settings → General → Language.
 
 ---
 
