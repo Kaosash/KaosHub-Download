@@ -244,6 +244,8 @@ Just say **"Jarvis"**. Ask for a film, the weather or the football score, or jus
 
 **Android home screen widget:** Continue watching sits on your phone's home screen. Tap it to carry on.
 
+**Cast to your TV:** on the Android app, tap the cast button at the top, pick your Chromecast or Google TV, then press Play on any film or episode. It plays on the TV and your phone becomes the remote (pause, skip, volume). The TV fetches the film itself, so you can lock your phone. Some files (mostly 4K HDR, Dolby Vision or Atmos) can't play on a Chromecast: KaosHub tells you, and you can pick another stream.
+
 **More than one monitor?** Pick the screen KaosHub opens on, like your TV, in Settings → General → Start-up & window.
 
 ---
