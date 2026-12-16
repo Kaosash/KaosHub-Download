@@ -123,7 +123,7 @@ One Premium key works on **5 devices in the same home**: the device with the key
 
 <img src="screenshots/rooms.jpg" alt="Every section has its own room" width="100%">
 
-Every section has its own room, with its own 3D icons, so you always know where you are.
+Every section has its own room and its own glowing icon, so you always know where you are. KaosHub opens with its own start-up film (press any key to skip).
 
 ---
 
@@ -145,7 +145,10 @@ Every section has its own room, with its own 3D icons, so you always know where 
 </table>
 
 - **Skip intro, up next:** skip intros and recaps with one press, and the next episode starts by itself.
-- **Subtitles found for you:** pick a language and KaosHub finds them.
+- **Subtitles found for you:** pick a language and KaosHub finds them. Make them bigger, yellow or on a dark box.
+- **Previously on…:** back to a show after a week away? A quick reminder of the last episode before the next one plays.
+- **Share it:** send a friend a picture card of what you're watching, with the link to get KaosHub.
+- **Your week ahead:** every Friday, one pop-up with the new episodes and films coming for you.
 - **Your own cinema:** the lights dim and the curtains open when the film starts.
 - **Never miss a release:** reminders when something comes out, and "Tell me when it's ready" for films you're waiting for.
 - **3D Films:** a section with only your 3D films (side-by-side, top-and-bottom or Blu-ray 3D). Play there always plays the 3D copy, ready for your 3D TV, projector or VR headset. It also shows more films made in 3D (popular, newest and best-loved), and Best stream there only plays a 3D version from your add-ons. Free for everyone.
@@ -190,6 +193,10 @@ Every section has its own room, with its own 3D icons, so you always know where 
 </tr>
 </table>
 
+- **Free to keep this week:** the games given away free on Epic Games, Steam and GOG, with a pop-up when a new one comes out (if you switch it on).
+- **Controller friendly:** press Start on an Xbox or PlayStation controller to see what every button does. It works in films too.
+- **Trakt:** what you watch in other apps gets a watched tick in KaosHub too.
+
 ---
 
 ## 🤖 Meet Jarvis
@@ -221,6 +228,7 @@ Just say **"Jarvis"**. Ask for a film, the weather or the football score, or jus
 </tr>
 </table>
 
+- **Your own photo:** use a photo from your PC or phone as your profile picture.
 - **Profile PINs:** lock any profile with a 4-number PIN, so kids can't open the grown-ups' profiles.
 - **Easy mode:** bigger words, just the four main sections and one big Play button. Perfect for grandparents.
 - **Wrapped:** look back on your year of watching.
