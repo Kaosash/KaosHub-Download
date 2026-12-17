@@ -129,7 +129,14 @@ One Premium key works on **5 devices in the same home**: the device with the key
 
 ### How to get Premium
 
-1. In KaosHub, open **Settings → Premium** and tap **Pay** on the plan you want.
+**By card (quickest):** in KaosHub, open **Settings → Premium** and tap **Pay by card** on the plan you want. Pay with a card, Apple Pay or Google Pay on Stripe's secure page (on a TV, scan the code and pay on your phone). **Premium turns on by itself** as soon as you've paid, and your **Premium key** (PRO-…) is emailed to you.
+
+- Your key works on **up to 5 devices**, anywhere: type it in **Settings → Premium** on each one. **Manage devices** there removes an old one.
+- **Manage or cancel my plan** (Settings → Premium) lets you change your card or cancel monthly and yearly plans. Premium stays until the end of what you've paid for.
+
+**Or by PayPal:**
+
+1. In KaosHub, open **Settings → Premium** and tap **Pay** under *Or pay with PayPal*.
 2. Pay on the [KaosHub PayPal page](https://www.paypal.com/biz/profile/kaosstore57). KaosHub copies a note with your plan and your **home code**. Paste it into the PayPal message.
 3. You get your **Premium key** back. Paste it into **Settings → Premium**, and every section opens.
 
@@ -289,7 +296,7 @@ Just say **"Jarvis"**. Ask for a film, the weather or the football score, or jus
 - **Signed updates:** KaosHub only installs updates that carry its own signature.
 - **Premium keys** are signed too, so they can't be faked.
 - **Backups** you can save to a USB stick.
-- **What it sends, and where:** only to the services you set up, to do their job (TMDB for posters, your cloud service for your films, add-ons, Trakt or your TV provider if you add them). The weather sends the town you pick to Open-Meteo. Jarvis AI, only if you turn it on, sends what you ask to the AI service you choose.
+- **What it sends, and where:** only to the services you set up, to do their job (TMDB for posters, your cloud service for your films, add-ons, Trakt or your TV provider if you add them). The weather sends the town you pick to Open-Meteo. Jarvis AI, only if you turn it on, sends what you ask to the AI service you choose. Buying Premium by card: Stripe takes the payment (card details never reach KaosHub), and KaosHub’s key server keeps your email, your key and the names of the devices using it, so the 5-device limit works.
 - **No adverts, no tracking, no analytics,** and no KaosHub account. Your watch history and library are never sent to KaosHub's maker.
 - **Feedback and problem reports** go out only when you press Send, and you see everything in them first. The full list is in Settings → Help & support.
 
