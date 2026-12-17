@@ -179,7 +179,7 @@ Every section has its own room and its own glowing icon, so you always know wher
 <td><img src="screenshots/recordings.jpg" alt="My Recordings"><br><b>My Recordings.</b> What you've recorded, what's coming up, and whole series that record by themselves.</td>
 </tr>
 <tr>
-<td><img src="screenshots/player.jpg" alt="Player"><br><b>A proper cinema player.</b> 4K, HDR and Dolby Vision, Dolby Atmos and DTS:X to your receiver (with a speaker test for stereo, 5.1 and 7.1, and a proper Dolby Atmos test in Settings, a Dolby Atmos Films row in Movies, and a Dolby Atmos genre next to Comedy, Action and the rest), and it tells you what time the film ends.</td>
+<td><img src="screenshots/player.jpg" alt="Player"><br><b>A proper cinema player.</b> 4K, HDR and Dolby Vision, Dolby Atmos and DTS:X to your receiver (with a speaker test for stereo, 5.1 and 7.1, and a proper Dolby Atmos test in Settings, a Dolby Atmos Films row in Movies, and a Dolby Atmos genre next to Comedy, Action and the rest), and it tells you what time the film ends. On phones, tablets and Fire TV, films and shows play in KaosHub's own player too, in 4K, HDR, Dolby Vision and Dolby Atmos when your TV and soundbar can.</td>
 <td><img src="screenshots/streams.jpg" alt="Add-ons"><br><b>More to watch, with your add-ons.</b> Add your own Stremio add-ons. Best stream picks the best one, and tries the next if one is broken.</td>
 </tr>
 </table>
@@ -328,7 +328,29 @@ Just say **"Jarvis"**. Ask for a film, the weather or the football score, or jus
 
 **Any screen size:** KaosHub sizes itself to your screen, 1080p, 1440p or 4K, on a PC or a TV, so it looks the same everywhere.
 
-**Fire TV Stick and Android TV:** tick **Start KaosHub when the TV starts** in Settings → General and it opens by itself when the TV starts up or wakes up. On a TV, KaosHub keeps things light so it stays quick: Jarvis talks and shows his words without the robot on screen, and the menu only shows what works on a TV (the 3D printer, emulators, launchers, Discord, gaming and karaoke stay on the PC, phone and tablet).
+**Fire TV Stick and Android TV:** tick **Start KaosHub when the TV starts** in Settings → General and it opens by itself when the TV starts up or wakes up. On a TV, KaosHub keeps things light so it stays quick: Jarvis talks and shows his words without the robot on screen, and the menu only shows what works there.
+
+### 🖥️ PC or 📱 Android: what you get
+
+| | 🖥️ **Windows PC / laptop** | 📱 **Android phone & tablet** | 📺 **Fire TV Stick & Android TV** |
+|---|:---:|:---:|:---:|
+| Films & shows, Continue Watching, My List, trailers | ✅ | ✅ | ✅ |
+| Built-in player: 4K, HDR, Dolby Vision, Dolby Atmos, Skip intro, Up Next | ✅ | ✅ | ✅ |
+| Free Movies/Shows (your Stremio add-ons) | ✅ | ✅ | ✅ |
+| Live TV, TV guide, sport, YouTube, Apps | ✅ | ✅ | ✅ |
+| Music, podcasts, audiobooks, news, quiz night | ✅ | ✅ | ✅ |
+| Jarvis (talk to him, he answers) | ✅ with the robot | ✅ with the robot | ✅ words and voice, no robot (keeps the TV quick) |
+| Profiles, kids mode, PINs, Premium | ✅ | ✅ | ✅ |
+| Controller / TV remote | ✅ | ✅ | ✅ |
+| Cast to a Chromecast / Google TV | | ✅ | |
+| Home screen widget | | ✅ | |
+| Opens by itself when the TV wakes up | | | ✅ |
+| Home server for your other devices | ✅ | | |
+| Watch Party | ✅ | | |
+| 3D Printer, Emulators, Launchers, Gaming, Discord, Karaoke | ✅ | | |
+| Picture previews on the progress bar, night-mode sound | ✅ | | |
+
+On the PC the player is mpv, and on Android it's KaosHub's own player built on Media3 (Google's player). If an Android device can't play a file's sound (some DTS or TrueHD tracks on phones), KaosHub hands it to your other player (Just Player, VLC or MX Player) at the same place. 4K, HDR and Dolby Atmos need a TV, soundbar or receiver that supports them.
 
 ---
 
@@ -369,6 +391,7 @@ This page only holds the finished app. KaosHub's code is private.
 KaosHub for Windows comes with these free open-source programs, unchanged. Each one belongs to its own makers and keeps its own licence. Their source code is at:
 
 - mpv: https://github.com/mpv-player/mpv
+- Media3 / ExoPlayer (the player in KaosHub for Android, Apache 2.0): https://github.com/androidx/media
 - MPC-HC: https://github.com/clsid2/mpc-hc
 - RetroArch: https://github.com/libretro/RetroArch
 - Dolphin: https://github.com/dolphin-emu/dolphin
