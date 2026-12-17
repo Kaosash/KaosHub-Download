@@ -184,7 +184,7 @@ Every section has its own room and its own glowing icon, so you always know wher
 </tr>
 </table>
 
-- **Free Movies/Shows:** paste a repo link (a list of add-ons) or one Stremio add-on link, and install the add-ons you want. Free Stremio add-ons work too. Their live channels, movies and shows get their own section, apart from the rest of the app: with the same rows as Movies and TV Shows (and a button to switch between them), badges on each stream (HDR, Dolby Vision, Dolby Atmos, 7.1), the cinema intro, and a search, so any movie or show shows what your repo add-ons have, with its own Continue Watching. A step-by-step guide is right on the page. KaosHub doesn't come with any repos, and Kodi's own add-ons don't run in KaosHub. Free for everyone.
+- **Free Movies/Shows:** paste a repo link (a list of add-ons) or one Stremio add-on link, and install the add-ons you want. Free Stremio add-ons work too ([step-by-step guide](#-free-moviesshows-add-a-stremio-add-on-step-by-step)). Their live channels, movies and shows get their own section, apart from the rest of the app: with the same rows as Movies and TV Shows (and a button to switch between them), badges on each stream (HDR, Dolby Vision, Dolby Atmos, 7.1), the cinema intro, and a search, so any movie or show shows what your repo add-ons have, with its own Continue Watching. A step-by-step guide is right on the page. KaosHub doesn't come with any repos, and Kodi's own add-ons don't run in KaosHub. Free for everyone.
 - **Skip intro, up next:** skip intros and recaps with one press, and the next episode starts by itself.
 - **A cinema intro before every film:** lights down, the KaosHub logo and the film's own opening, then a 3, 2, 1. At the end it shows (and Jarvis says) the picture and sound, like **4K Ultra HD, HDR, Dolby Vision, Dolby Atmos, 7.1 surround**, only when the film really is in that format.
 - **Subtitles found for you:** pick a language and KaosHub finds them. Make them bigger, yellow or on a dark box.
@@ -196,6 +196,34 @@ Every section has its own room and its own glowing icon, so you always know wher
 - **3D Films:** a section with only your 3D films (side-by-side, top-and-bottom or Blu-ray 3D). Play there always plays the 3D copy, ready for your 3D TV, projector or VR headset. It also shows more films made in 3D (popular, newest and best-loved), and Best stream there only plays a 3D version from your add-ons. Free for everyone.
 - **Spotlight rows:** in Continue Watching and Today's Top, the card you're on grows into a big picture with the title, with the time left, genre, year, seasons, age rating and a short description underneath.
 - **Download for later:** watch without Wi-Fi, or let your PC download overnight and send it to your phone.
+
+### 🧩 Free Movies/Shows: add a Stremio add-on, step by step
+
+Free Movies/Shows uses **Stremio add-ons**, so the add-ons you'd use in Stremio work in KaosHub too. It's free for everyone.
+
+**1. Get the add-on's link from Stremio**
+- Open **Stremio** (the app, or [web.stremio.com](https://web.stremio.com) in a browser) and go to **Add-ons** (the puzzle piece).
+- Pick the add-on you want and open it.
+- Press **Share** (or **Copy link**) to copy its link. It ends in **/manifest.json**, and it can start with `https://` or `stremio://`. Both work.
+- An add-on with its own website (one that asks you to set it up first) shows the same link on its page once you've set it up. Copy that one, because it holds your settings.
+
+**2. Add it to KaosHub**
+- In KaosHub, open **Free Movies/Shows** in the menu on the left.
+- Paste the link into the box at the top and press **Add repo**.
+- A list of add-ons (a repo) works the same way: paste its link and every add-on in it shows up.
+
+**3. Install it**
+- Press **Install** next to the add-on. It changes to **Installed**.
+
+**4. Watch**
+- Scroll down: the same rows as Movies, with a **TV Shows** button to switch, plus a search box. Live channels show at the top if the add-on has any.
+- Pick a movie or show to see its streams, with badges like **4K, HDR, Dolby Vision, Dolby Atmos**. Tap one to play, or press **Best stream**.
+
+**Good to know**
+- What you add here stays in Free Movies/Shows. It never mixes with your normal Movies, Shows or Home, and it has its own Continue Watching.
+- The same guide is on the Free Movies/Shows page itself (**How to add a repo to KaosHub**).
+- Torrent-only streams don't play, and add-ons that only add subtitles can't be installed. KaosHub doesn't come with any add-ons or repos. Only add ones you trust.
+- Phones and TVs linked to your PC use the PC's add-ons, so add them on the PC.
 
 ---
 
