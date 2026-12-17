@@ -195,6 +195,7 @@ Every section has its own room and its own glowing icon, so you always know wher
 - **Never miss a release:** reminders when something comes out, and "Tell me when it's ready" for films you're waiting for.
 - **3D Films:** a section with only your 3D films (side-by-side, top-and-bottom or Blu-ray 3D). Play there always plays the 3D copy, ready for your 3D TV, projector or VR headset. It also shows more films made in 3D (popular, newest and best-loved), and Best stream there only plays a 3D version from your add-ons. Free for everyone.
 - **Spotlight rows:** in Continue Watching and Today's Top, the card you're on grows into a big picture with the title, with the time left, genre, year, seasons, age rating and a short description underneath.
+- **Trailers as you browse:** on Movies and Shows, the film or show you're on grows into a big picture right in its row and its trailer plays in it (silently, with a sound button). Works with a mouse, the TV remote or a controller.
 - **Download for later:** watch without Wi-Fi, or let your PC download overnight and send it to your phone.
 
 ### 🧩 Free Movies/Shows: add a Stremio add-on, step by step
