@@ -33,12 +33,30 @@ Get the newest version from **[Releases](../../releases/latest)**:
 | --- | --- | --- |
 | 🖥️ **Windows PC** | `KaosHub-Install-<version>.exe` | Open it and press **Install**. Jarvis shows you around while it installs. |
 | 📱 **Android phone, tablet or TV** | `KaosHub-<version>.apk` | Open it on the device. Android asks you once to allow installing it. |
+| 🔥 **Fire TV Stick** | `KaosHub-Android.apk` | With the free **Downloader** app: see [Fire TV Stick](#-fire-tv-stick) below. |
 
 **Windows shows a blue warning?** "Windows protected your PC" appears because KaosHub is made by one person without a paid code-signing certificate. Press **More info**, then **Run anyway**. Every KaosHub update is still checked against KaosHub's own signature before it installs.
 
 **Download size:** about 1 GB for Windows, because it carries the optional OrcaSlicer installer (tick the box if you want it). The Android app is about 90 MB.
 
 **Already have KaosHub?** You don't need to do anything. It updates itself from here: the new version downloads quietly and goes in when nobody's using KaosHub. Every update is signed, and KaosHub refuses anything without the KaosHub signature.
+
+### 🔥 Fire TV Stick
+
+A Fire TV Stick runs Android underneath, so it runs the KaosHub Android app, with the remote. It isn't in the Amazon Appstore, so you put it on with the free **Downloader** app. About 5 minutes, once.
+
+1. On the Fire Stick, search for **Downloader** (the orange one by AFTVnews) and install it.
+2. Go to **Settings → My Fire TV → Developer options → Install unknown apps** and turn it **on for Downloader**.
+   No Developer options? Go to **Settings → My Fire TV → About**, press select on your device's name **7 times**, then go back.
+3. Open **Downloader**, type this address and press **Go**:
+   `github.com/Kaosash/KaosHub-Download/releases/latest/download/KaosHub-Android.apk`
+   It's always the newest version. **Got KaosHub on a PC?** Turn on its home server (Settings → Devices → Watch on Xbox / TV) and type the shorter address it shows, with **/apk** at the end, like `http://192.168.1.20:8787/apk`.
+4. Press **Install**, then **Done**. Downloader offers to delete the download file: you can, KaosHub is installed.
+5. KaosHub is in **Your Apps & Channels** (hold the Home button → Apps). Press ☰ on it and pick **Move to front** to keep it on your home screen.
+
+Then connect it to your PC with the PIN, or put your keys in on the TV. Arrows move, select picks, back goes back, and on Live TV up and down change channel. KaosHub updates itself on the TV (if it asks, allow **Install unknown apps** for KaosHub too).
+
+**Needs Fire OS 7 or newer** (Settings → My Fire TV → About). The newest Fire TV Stick 4K Select runs Amazon's new Vega OS, which can't install Android apps. **Android TV and Google TV** (Sony, Philips, TCL, Chromecast with Google TV, Nvidia Shield) work the same way. The full guide is in the app too: **Settings → Setup guide → Fire TV Stick & Android TV**.
 
 ### What you need
 
@@ -50,7 +68,7 @@ Get the newest version from **[Releases](../../releases/latest)**:
 
 <table><tr>
 <td width="50%"><img src="screenshots/setup-skip.jpg" alt="The setup, with Skip for now"><br><b>Skip for now.</b> The setup says what's needed (just a free TMDB key) and what's optional. No keys yet? Skip it.</td>
-<td width="50%"><img src="screenshots/look-around.jpg" alt="Look around first"><br><b>Look around first.</b> What works straight away, and the 7-day free trial.</td>
+<td width="50%"><img src="screenshots/languages.jpg" alt="KaosHub in Spanish"><br><b>Your language.</b> English, Spanish, French, German or Portuguese: it follows your device, or pick one in Settings.</td>
 </tr></table>
 
 **You don't need a home server.** KaosHub works on its own on a PC, a phone, a tablet or an Android TV. A PC at home is only needed if you want your devices to share one library and carry on where you left off. Sharing Premium works without one (see [On every screen](#-on-every-screen)).
@@ -123,6 +141,11 @@ One Premium key works on **5 devices in the same home**: the device with the key
 
 <img src="screenshots/rooms.jpg" alt="Every section has its own room" width="100%">
 
+<table><tr>
+<td width="50%"><img src="screenshots/menu.jpg" alt="The menu, with its own icon for every section"><br><b>A picture for every section.</b> The menu hides so pages get the whole screen, and slides out when you move to the left edge.</td>
+<td width="50%"><img src="screenshots/own-rows.jpg" alt="Make your own row"><br><b>Make your own rows.</b> Pick genres, years, a lowest score, length and order, and it becomes a row on Movies or Shows.</td>
+</tr></table>
+
 Every section has its own room and its own glowing icon, so you always know where you are. KaosHub opens with its own start-up film (press any key to skip). Pick your own colour for each profile: blue, purple, pink, red, green or gold. On a PC the menu on the left hides so pages get the whole screen: move the mouse to the left edge (or press left on a controller) to open it. On Movies and Shows, **Arrange rows** lets each profile hide rows, change their order, and **make its own rows**: pick genres, years, a lowest score, length and order (for example "Best Rated 90s Comedy Movies"). KaosHub speaks English, Spanish, French, German and Portuguese: it follows your device, or pick one in Settings → General → Language.
 
 ---
@@ -132,11 +155,15 @@ Every section has its own room and its own glowing icon, so you always know wher
 <table>
 <tr>
 <td width="50%"><img src="screenshots/home.jpg" alt="Home"><br><b>Everything, the moment you sit down.</b> Carry on where you left off, with new arrivals, trailers and picks made for you.</td>
-<td width="50%"><img src="screenshots/title.jpg" alt="Film page"><br><b>Know before you watch.</b> Trailers, the cast, age ratings and picture quality. Shows have every season and episode in order.</td>
+<td width="50%"><img src="screenshots/title.jpg" alt="Film page"><br><b>Know before you watch.</b> The trailer plays at the top as soon as you open it. The cast, age ratings and picture quality. Shows have every season and episode in order.</td>
 </tr>
 <tr>
 <td><img src="screenshots/library.jpg" alt="Library"><br><b>Your whole library, sorted.</b> By genre, with filters for length, year, 4K, HDR and what you haven't seen. Anime and 3D Films have their own sections.</td>
 <td><img src="screenshots/collections.jpg" alt="Collections"><br><b>Every saga, every star.</b> Film series in the right order, and a page for every actor you love.</td>
+</tr>
+<tr>
+<td><img src="screenshots/continue.jpg" alt="Continue Watching with the spotlight card"><br><b>Spotlight rows.</b> The card you're on grows into a big picture with the time left, the episode and a short description. Tap the X to take something off Continue Watching.</td>
+<td><img src="screenshots/recordings.jpg" alt="My Recordings"><br><b>My Recordings.</b> What you've recorded, what's coming up, and whole series that record by themselves.</td>
 </tr>
 <tr>
 <td><img src="screenshots/player.jpg" alt="Player"><br><b>A proper cinema player.</b> 4K, HDR and Dolby Vision, Dolby Atmos and DTS:X to your receiver (with a speaker test for stereo, 5.1 and 7.1, and a proper Dolby Atmos test in Settings, and a Dolby Atmos Films row in Movies), and it tells you what time the film ends.</td>
@@ -161,17 +188,17 @@ Every section has its own room and its own glowing icon, so you always know wher
 
 <table>
 <tr>
-<td width="33%"><img src="screenshots/livetv.jpg" alt="Live TV"><br><b>Live TV, with a real guide.</b> Free channels, what's on now and next, plus your own IPTV list.</td>
+<td width="33%"><img src="screenshots/livetv.jpg" alt="Live TV"><br><b>Live TV, with a real guide.</b> Big tiles like a TV box: the guide, My Recordings, Sports and Free TV.</td>
 <td width="33%"><img src="screenshots/football.jpg" alt="Football"><br><b>Live football.</b> Scores, results and tables, with goal alerts for your team.</td>
 <td width="33%"><img src="screenshots/youtube.jpg" alt="YouTube"><br><b>YouTube on the big screen.</b> Your channels' latest videos, with everyone's own sign-in.</td>
 </tr>
 </table>
 
-<p align="center"><img src="screenshots/livetv-guide.jpg" alt="Live TV: your channels sorted like Sky, with favourites and the full TV guide" width="100%"><br><i>Your channels sorted like Sky, with favourites and the full TV guide (made-up channels).</i></p>
+<p align="center"><img src="screenshots/livetv-guide.jpg" alt="Live TV: your channels sorted into groups, with favourites and the full TV guide" width="100%"><br><i>Your channels sorted into groups, with favourites, channel numbers and the full TV guide (made-up channels).</i></p>
 
 - **Free for everyone:** Live TV, your provider and the TV guide are part of Free.
 - **Your own TV provider:** add an Xtream Codes login or an M3U playlist and get your channels, films and series with the full TV guide.
-- **Sorted like Sky:** your channels go into Entertainment, Movies, Sports, News, Documentaries, Kids and Music by themselves. Nothing to set up.
+- **Sorted for you:** your channels go into Entertainment, Movies, Sports, News, Documentaries, Kids and Music by themselves. Nothing to set up.
 - **Favourite channels:** press the star next to a channel to keep it in Favourites. Each profile has its own.
 - **Watch again:** if your provider keeps past programmes, pick one from earlier in the guide to watch it.
 - **Like a TV box:** big tiles (TV Guide, My Recordings, Sports, Free TV), a full-screen guide with the live picture in the corner, channel numbers (type one, or up / down in the player) and a channel banner with what's on now and next. Change channel with an Xbox / PlayStation controller (d-pad up / down, A for what's on) or a TV remote's Channel + / − buttons. Your provider's channels and guide stay apart from the free channels (Plex, Pluto TV, Tubi), which have their own Free TV screen.
@@ -191,7 +218,7 @@ Every section has its own room and its own glowing icon, so you always know wher
 <td><img src="screenshots/karaoke.jpg" alt="Karaoke"><br><b>A real karaoke machine.</b> Up to four singers with phones or mics. The words light up and you get a score.</td>
 </tr>
 <tr>
-<td><img src="screenshots/quiz.jpg" alt="Quiz"><br><b>Name that tune.</b> Music, film, TV and family quizzes for up to four players, with a weekly quiz night table.</td>
+<td><img src="screenshots/quiz.jpg" alt="Quiz"><br><b>Quiz night, game show style.</b> Jarvis hosts and reads the questions, with spotlights, a big clock, sound effects and a podium with confetti for the winner. Up to four players with their names, 5 to 30 questions, and Name that tune by music type and decade.</td>
 <td><img src="screenshots/books.jpg" alt="Podcasts and books"><br><b>Something to listen to.</b> Podcasts with new episodes, and books read aloud to the whole family.</td>
 </tr>
 </table>
@@ -213,7 +240,9 @@ Every section has its own room and its own glowing icon, so you always know wher
 
 Just say **"Jarvis"**. Ask for a film, the weather or the football score, or just have a chat. He walks over and points at what you asked for, knows each person's voice, and keeps listening until you're done.
 
-- **He gets to know you:** see what he's learned, teach him more, or make him forget. Every profile has its own.
+- **He gets to know you:** **Jarvis's Brain** shows everything he's learned as a glowing 3D brain with four lobes (about you, knowledge, habits and taste). Turn it with the mouse or a controller, search it, watch new things fly in as he learns them, teach him more, or make him forget. Every profile has its own.
+
+<p align="center"><img src="screenshots/brain.jpg" alt="Jarvis's Brain: a glowing 3D brain of everything Jarvis has learned" width="100%"><br><i>Jarvis's Brain (made-up profile).</i></p>
 - **Your house, by voice:** lights, heating, TVs, speakers and more, through Home Assistant.
 - **One word, lots done:** say "movie night" and he dims the lights, turns on the TV and opens your list.
 - **Point, pinch, play:** control KaosHub with your hands using a webcam or your phone's camera. Nothing leaves your device.
@@ -242,7 +271,7 @@ Just say **"Jarvis"**. Ask for a film, the weather or the football score, or jus
 
 <img src="screenshots/devices.jpg" alt="Phones, tablets and TVs" width="100%">
 
-**A home server is optional.** Every device works on its own. If you have a Windows PC, it can be your home server: Android phones, tablets and Android TV link to it with a QR code and pick up where you left off: pause on your phone, and the TV asks if you want to carry on from the same place. Kodi works too, and **Xbox is coming soon**.
+**A home server is optional.** Every device works on its own. If you have a Windows PC, it can be your home server: Android phones, tablets and Android TV link to it with a QR code and pick up where you left off: pause on your phone, and the TV asks if you want to carry on from the same place. Kodi works too (now with Live TV, the TV guide and your recordings), and **Xbox is coming soon**. **Fire TV Stick:** see [Fire TV Stick](#-fire-tv-stick).
 
 
 **Android home screen widget:** Continue watching sits on your phone's home screen. Tap it to carry on.
