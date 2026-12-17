@@ -91,6 +91,7 @@ The setup guide in the app shows you where to get each one, step by step, and th
 | YouTube on the big screen | ✅ | ✅ |
 | Profiles | Up to 5 | Unlimited |
 | Collections and Favourite Actors | ❌ | ✅ |
+| Repos: add-ons from a repo link, in their own section | ❌ | ✅ |
 | Football | ❌ | ✅ |
 | Music, podcasts, radio and books | ❌ | ✅ |
 | Gaming and retro games | ❌ | ✅ |
@@ -181,6 +182,7 @@ Every section has its own room and its own glowing icon, so you always know wher
 </tr>
 </table>
 
+- **Repos:** paste a repo link (a list of add-ons), see every add-on in it and install the ones you want. Their live channels, films and shows get their own **Repos** section, apart from the rest of the app. KaosHub doesn't come with any repos, and Kodi's own add-ons don't run in KaosHub. Premium.
 - **Skip intro, up next:** skip intros and recaps with one press, and the next episode starts by itself.
 - **A cinema intro before every film:** lights down, the KaosHub logo and the film's own opening, then a 3, 2, 1. At the end it shows (and Jarvis says) the picture and sound, like **4K Ultra HD, HDR, Dolby Vision, Dolby Atmos, 7.1 surround**, only when the film really is in that format.
 - **Subtitles found for you:** pick a language and KaosHub finds them. Make them bigger, yellow or on a dark box.
