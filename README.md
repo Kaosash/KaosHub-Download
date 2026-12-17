@@ -335,7 +335,7 @@ Just say **"Jarvis"**. Ask for a film, the weather or the football score, or jus
 | | 🖥️ **Windows PC / laptop** | 📱 **Android phone & tablet** | 📺 **Fire TV Stick & Android TV** |
 |---|:---:|:---:|:---:|
 | Films & shows, Continue Watching, My List, trailers | ✅ | ✅ | ✅ |
-| Built-in player: 4K, HDR, Dolby Vision, Dolby Atmos, Skip intro, Up Next | ✅ | ✅ | ✅ |
+| Built-in player: 4K, HDR, Dolby Vision, Dolby Atmos, Skip intro, Up Next, picture previews | ✅ | ✅ | ✅ |
 | Free Movies/Shows (your Stremio add-ons) | ✅ | ✅ | ✅ |
 | Live TV, TV guide, sport, YouTube, Apps | ✅ | ✅ | ✅ |
 | Music, podcasts, audiobooks, news, quiz night | ✅ | ✅ | ✅ |
@@ -348,7 +348,7 @@ Just say **"Jarvis"**. Ask for a film, the weather or the football score, or jus
 | Home server for your other devices | ✅ | | |
 | Watch Party | ✅ | | |
 | 3D Printer, Emulators, Launchers, Gaming, Discord, Karaoke | ✅ | | |
-| Picture previews on the progress bar, night-mode sound | ✅ | | |
+| Night-mode sound | ✅ | | |
 
 On the PC the player is mpv, and on Android it's KaosHub's own player built on Media3 (Google's player). If an Android device can't play a file's sound (some DTS or TrueHD tracks on phones), KaosHub hands it to your other player (Just Player, VLC or MX Player) at the same place. 4K, HDR and Dolby Atmos need a TV, soundbar or receiver that supports them.
 
