@@ -111,9 +111,11 @@ The setup guide in the app shows you where to get each one, step by step, and th
 | :---: | :---: | :---: |
 | **£3** a month | **£24** a year | **£140** once, for life |
 
-One Premium covers your whole home: the device with the key and up to 4 more (see below).
+One Premium covers your whole home: the device with the key and up to 4 more (see below). Pay **by card, Apple Pay or Google Pay** (Premium turns on by itself) or with **PayPal**. Monthly and yearly renew by themselves, and you can cancel any time in Settings → Premium.
 
 ### One key, 5 devices: no home server needed
+
+**Bought by card?** Your PRO-… key works on **5 devices anywhere**, at home or not: just type it in **Settings → Premium** on each one, and remove an old device there when you need to. The home Wi-Fi sharing below works too.
 
 One Premium key works on **5 devices in the same home**: the device with the key and up to 4 more. The device with the key can be a **Windows PC, an Android phone, a tablet or an Android TV**. You don't need a PC or a home server.
 
