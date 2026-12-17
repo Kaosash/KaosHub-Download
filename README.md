@@ -113,6 +113,8 @@ The setup guide in the app shows you where to get each one, step by step, and th
 | :---: | :---: | :---: |
 | **£3** a month | **£24** a year | **£140** once, for life |
 
+👑 **Premium gets all the new stuff first.** New features go to Premium members before anyone else.
+
 One Premium covers your whole home: the device with the key and up to 4 more (see below). Pay **by card, Apple Pay or Google Pay** (Premium turns on by itself) or with **PayPal**. Monthly and yearly renew by themselves, and you can cancel any time in Settings → Premium.
 
 ### One key, 5 devices: no home server needed
@@ -177,7 +179,7 @@ Every section has its own room and its own glowing icon, so you always know wher
 <td><img src="screenshots/recordings.jpg" alt="My Recordings"><br><b>My Recordings.</b> What you've recorded, what's coming up, and whole series that record by themselves.</td>
 </tr>
 <tr>
-<td><img src="screenshots/player.jpg" alt="Player"><br><b>A proper cinema player.</b> 4K, HDR and Dolby Vision, Dolby Atmos and DTS:X to your receiver (with a speaker test for stereo, 5.1 and 7.1, and a proper Dolby Atmos test in Settings, and a Dolby Atmos Films row in Movies), and it tells you what time the film ends.</td>
+<td><img src="screenshots/player.jpg" alt="Player"><br><b>A proper cinema player.</b> 4K, HDR and Dolby Vision, Dolby Atmos and DTS:X to your receiver (with a speaker test for stereo, 5.1 and 7.1, and a proper Dolby Atmos test in Settings, a Dolby Atmos Films row in Movies, and a Dolby Atmos genre next to Comedy, Action and the rest), and it tells you what time the film ends.</td>
 <td><img src="screenshots/streams.jpg" alt="Add-ons"><br><b>More to watch, with your add-ons.</b> Add your own Stremio add-ons. Best stream picks the best one, and tries the next if one is broken.</td>
 </tr>
 </table>
