@@ -182,7 +182,7 @@ Every section has its own room and its own glowing icon, so you always know wher
 </tr>
 </table>
 
-- **Free Movies/Shows:** paste a repo link (a list of add-ons) or one Stremio add-on link, and install the add-ons you want. Free Stremio add-ons work too. Their live channels, movies and shows get their own section, apart from the rest of the app: search any movie or show there to see what your repo add-ons have, with its own Continue Watching. A step-by-step guide is right on the page. KaosHub doesn't come with any repos, and Kodi's own add-ons don't run in KaosHub. Free for everyone.
+- **Free Movies/Shows:** paste a repo link (a list of add-ons) or one Stremio add-on link, and install the add-ons you want. Free Stremio add-ons work too. Their live channels, movies and shows get their own section, apart from the rest of the app: with the same rows as Movies and TV Shows (and a button to switch between them) and a search, so any movie or show shows what your repo add-ons have, with its own Continue Watching. A step-by-step guide is right on the page. KaosHub doesn't come with any repos, and Kodi's own add-ons don't run in KaosHub. Free for everyone.
 - **Skip intro, up next:** skip intros and recaps with one press, and the next episode starts by itself.
 - **A cinema intro before every film:** lights down, the KaosHub logo and the film's own opening, then a 3, 2, 1. At the end it shows (and Jarvis says) the picture and sound, like **4K Ultra HD, HDR, Dolby Vision, Dolby Atmos, 7.1 surround**, only when the film really is in that format.
 - **Subtitles found for you:** pick a language and KaosHub finds them. Make them bigger, yellow or on a dark box.
