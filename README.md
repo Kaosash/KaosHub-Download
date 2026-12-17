@@ -19,9 +19,9 @@
 
 ## 🎥 See it in action
 
-<a href="https://www.youtube.com/watch?v=lsmrXgnWYdc"><img src="screenshots/showcase.jpg" alt="Watch the KaosHub showcase on YouTube" width="100%"></a>
+<a href="https://www.youtube.com/watch?v=ojgYqKfA_r4"><img src="screenshots/showcase.jpg" alt="Watch the KaosHub showcase on YouTube" width="100%"></a>
 
-<p align="center"><a href="https://www.youtube.com/watch?v=lsmrXgnWYdc"><b>▶ Watch the showcase on YouTube</b></a> (6 minutes): the real app, every section and setting, with Jarvis saying what each part does<br><sub>Or <a href="https://github.com/Kaosash/KaosHub-Download/releases/download/showcase/KaosHub-Showcase.mp4">download the video</a> (71 MB)</sub></p>
+<p align="center"><a href="https://www.youtube.com/watch?v=ojgYqKfA_r4"><b>▶ Watch the showcase on YouTube</b></a> (7 minutes): the real app, every section and setting, with Jarvis saying what each part does<br><sub>Or <a href="https://github.com/Kaosash/KaosHub-Download/releases/download/showcase/KaosHub-Showcase.mp4">download the video</a> (88 MB)</sub></p>
 
 ---
 
@@ -88,9 +88,10 @@ The setup guide in the app shows you where to get each one, step by step, and th
 | Home, Movies, TV Shows | ✅ | ✅ |
 | 3D Films, Anime and My List | ✅ | ✅ |
 | Live TV with your own TV provider and the TV guide | ✅ | ✅ |
+| YouTube on the big screen | ✅ | ✅ |
 | Profiles | Up to 5 | Unlimited |
 | Collections and Favourite Actors | ❌ | ✅ |
-| Football and YouTube | ❌ | ✅ |
+| Football | ❌ | ✅ |
 | Music, podcasts, radio and books | ❌ | ✅ |
 | Gaming and retro games | ❌ | ✅ |
 | Karaoke and quiz games | ❌ | ✅ |
@@ -181,6 +182,7 @@ Every section has its own room and its own glowing icon, so you always know wher
 </table>
 
 - **Skip intro, up next:** skip intros and recaps with one press, and the next episode starts by itself.
+- **A cinema intro before every film:** lights down, the KaosHub logo and the film's own opening, then a 3, 2, 1. At the end it shows (and Jarvis says) the picture and sound, like **4K Ultra HD, HDR, Dolby Vision, Dolby Atmos, 7.1 surround**, only when the film really is in that format.
 - **Subtitles found for you:** pick a language and KaosHub finds them. Make them bigger, yellow or on a dark box.
 - **Previously on…:** back to a show after a week away? A quick reminder of the last episode before the next one plays.
 - **Share it:** send a friend a picture card of what you're watching, with the link to get KaosHub.
@@ -211,6 +213,8 @@ Every section has its own room and its own glowing icon, so you always know wher
 - **Favourite channels:** press the star next to a channel to keep it in Favourites. Each profile has its own.
 - **Watch again:** if your provider keeps past programmes, pick one from earlier in the guide to watch it.
 - **Like a TV box:** big tiles (TV Guide, My Recordings, Sports, Free TV), a full-screen guide with the live picture in the corner, channel numbers (type one, or up / down in the player) and a channel banner with what's on now and next. Change channel with an Xbox / PlayStation controller (d-pad up / down, A for what's on) or a TV remote's Channel + / − buttons. Your provider's channels and guide stay apart from the free channels (Plex, Pluto TV, Tubi), which have their own Free TV screen.
+- **The guide right on the page:** once your provider is added, the TV guide sits under the tiles, so you can browse it and press Watch without opening anything. The TV Guide tile still opens it full screen with the live picture.
+- **Sports channels on the Sports page:** your provider's sports channels (and only those) are on the Sports page too, in the same guide, next to the free sports channels and the football scores.
 - **Record live TV (PC):** record what's on now, pick a programme in the guide, or record a whole series. Everything is in **My Recordings**, saved in Videos\KaosHub Recordings. KaosHub needs to be open (or in the tray) to record, and only channels from your own TV playlist can be recorded.
 
 ---
@@ -247,7 +251,7 @@ Every section has its own room and its own glowing icon, so you always know wher
 </tr>
 </table>
 
-Just say **"Jarvis"**. Ask for a film, the weather or the football score, or just have a chat. He walks over and points at what you asked for, knows each person's voice, and keeps listening until you're done.
+Just say **"Jarvis"**. Ask for a film, the weather or the football score, or just have a chat. He walks over and points at what you asked for, knows each person's voice, and keeps listening until you're done. He never listens until you say Jarvis (or press his button).
 
 - **He gets to know you:** **Jarvis's Brain** shows everything he's learned as a glowing 3D brain with four lobes (about you, knowledge, habits and taste). Turn it with the mouse or a controller, search it, watch new things fly in as he learns them, teach him more, or make him forget. Every profile has its own.
 
