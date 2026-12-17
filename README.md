@@ -328,7 +328,7 @@ Just say **"Jarvis"**. Ask for a film, the weather or the football score, or jus
 
 **Any screen size:** KaosHub sizes itself to your screen, 1080p, 1440p or 4K, on a PC or a TV, so it looks the same everywhere.
 
-**Fire TV Stick and Android TV:** tick **Start KaosHub when the TV starts** in Settings → General and it opens by itself when the TV starts up.
+**Fire TV Stick and Android TV:** tick **Start KaosHub when the TV starts** in Settings → General and it opens by itself when the TV starts up or wakes up.
 
 ---
 
