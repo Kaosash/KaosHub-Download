@@ -60,6 +60,8 @@ Then connect it to your PC with the PIN, or put your keys in on the TV. Arrows m
 
 **On a TV, every page has its own fast TV screen** (new in 1.9.40), drawn by the TV itself so moving around with the remote has no lag: Home, Movies, Shows, Live TV, film pages, Search, Settings and every page under More. The menu runs across the top, with Settings and your profile on the right (with a crown if you have Premium). The film you're on grows into a big picture with its details underneath, and its trailer plays silently after 3 seconds. Movies and Shows keep their genres. Live TV has a full-screen TV guide laid out like a TV box, with the channel you're on playing live in the corner, and you can record from the TV (your PC does the recording). The PC looks the same as always.
 
+**Quiz nights on the TV** (new in 1.9.42): every game and every choice has its own picture, the four answers come up big in game-show colours (film and TV quizzes show each film on its answer), the clock and everyone's scores sit underneath, and the right answer lights up green. Up to 4 players. The menu boxes on every TV page have pictures too (1.9.43), and phones, tablets and TVs now check for updates every hour, with a Force update button in Settings.
+
 ### What you need
 
 - **A free TMDB key** for every film and show: posters, descriptions and trailers. That's the only thing you need.
