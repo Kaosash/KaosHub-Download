@@ -58,6 +58,8 @@ Then connect it to your PC with the PIN, or put your keys in on the TV. Arrows m
 
 **Needs Fire OS 7 or newer** (Settings → My Fire TV → About). The newest Fire TV Stick 4K Select runs Amazon's new Vega OS, which can't install Android apps. **Android TV and Google TV** (Sony, Philips, TCL, Chromecast with Google TV, Nvidia Shield) work the same way. The full guide is in the app too: **Settings → Setup guide → Fire TV Stick & Android TV**.
 
+**On a TV, every page has its own fast TV screen** (new in 1.9.40), drawn by the TV itself so moving around with the remote has no lag: Home, Movies, Shows, Live TV, film pages, Search, Settings and every page under More. The menu runs across the top, with Settings and your profile on the right (with a crown if you have Premium). The film you're on grows into a big picture with its details underneath, and its trailer plays silently after 3 seconds. Movies and Shows keep their genres. Live TV has a full-screen TV guide laid out like a TV box, with the channel you're on playing live in the corner, and you can record from the TV (your PC does the recording). The PC looks the same as always.
+
 ### What you need
 
 - **A free TMDB key** for every film and show: posters, descriptions and trailers. That's the only thing you need.
